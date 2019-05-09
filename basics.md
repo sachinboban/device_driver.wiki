@@ -42,7 +42,7 @@ the so marked function and its memory freed once the initialization is complete
 for built-in drivers (and not for loadable modules). This makes the memory free
 for other uses.
 
-## De-iniialization/Cleanup
+## De-initialization/Cleanup
 This routine un-registers interfaces as well as returns any allocated resources
 before the module is removed.
 ```c

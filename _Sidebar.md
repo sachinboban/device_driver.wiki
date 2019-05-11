@@ -1,9 +1,14 @@
 **Contents**
-* [Home](Home.md)
-* [Build Module](Build.md)
-* [Load/Unload Module](insmod.md)
-* [Module Basics](basics.md)
-  + [License](basics.md#licence-optional)
-  + [Author](basics.mdi#author-optional)
-  + [Initialization](basics.md#initialization)
-  + [De-iniialization/Cleanup](basics.md#de-iniializationcleanup)
+* [Home][home]
+* [Build Module][build]
+* [Load/Unload Module][insmod]
+* [Module Basics][basics]
+  + License
+  + Author
+  + Initialization
+  + De-iniialization/Cleanup
+
+[home]: https://github.com/sachinboban/device_driver/wiki
+[build]: https://github.com/sachinboban/device_driver/wiki/build
+[insmod]: https://github.com/sachinboban/device_driver/wiki/insmod
+[basics]: https://github.com/sachinboban/device_driver/wiki/basics

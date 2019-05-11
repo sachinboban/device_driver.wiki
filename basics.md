@@ -35,7 +35,7 @@ Initialization function are defined static since they and never used outside
 the file. It is mandatory to use `module_init()`, without which the
 initialization function shall never be called.
 
-### `__init` (Optional)
+### __init (Optional)
 `__init` macro can be used to denote functions or initialized data as
 _initialization_ functions. This gives a hint to the kernel as to discard
 the so marked function and its memory freed once the initialization is complete
@@ -55,14 +55,14 @@ module_exit(foo_exit);
 `module_exit()` is necessary to find the cleanup function. Without this, kernel
 does not allow the module to be unloaded.
 
-### `__exit` (Optional)
+### __exit (Optional)
 `__exit` macro results in the omission of the function if the module is built
 into the kernel and no effect for loadable modules. If the kernel is configured
 with unloading of modules as disabled, functions marked as `__exit` as
 discarded.
 
-## `printk()`
-`printk()` is a logging machanism provided by the kernel. It can be used to log
+## printk()
+`printk()` is a logging mechanism provided by the kernel. It can be used to log
 information as well as to give some warnings. For this `printk()` comes with
 priority levels. Multiple priorities are available in ther kernel. They (and
 their descriptions) can be found in `linux/kernel.h`.
